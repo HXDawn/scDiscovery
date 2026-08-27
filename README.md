@@ -7,6 +7,7 @@ scDiscovery is an entropy-guided framework applicable to single-cell datasets fr
 ## Table of Contents
 
 - [Datasets](#datasets)
+- [System requirements](#system-requirements)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Tutorial](#tutorial)
@@ -33,6 +34,19 @@ scDiscovery/
 └── requirements.txt
 ```
 
+
+## System requirements 
+
+scDiscovery has been tested under the following environment: 
+- Operating system: Ubuntu 20.04.6 LTS
+- Python: 3.10.6
+- PyTorch: 2.0.0+cu118
+- CUDA: 11.8
+- Scanpy: 1.11.2
+- GPU: NVIDIA H100 PCIe
+
+A complete list of software dependencies is provided in `requirements.txt`.
+
 ## Installation
 
 To reproduce scDiscovery, we suggest first creating a conda environment:
@@ -54,6 +68,8 @@ Install the required packages:
 ```bash
 pip install -r requirements.txt
 ```
+
+Typical installation time is approximately 30 minutes, depending on hardware and network conditions.
 
 ## Usage
 
