@@ -12,6 +12,7 @@ scDiscovery is an entropy-guided framework applicable to single-cell datasets fr
 - [Usage](#usage)
 - [Tutorial](#tutorial)
 - [Output](#output)
+- [License](#license)
 - [Citation](#citation)
 
 ## Datasets
@@ -148,6 +149,11 @@ The main output files include:
 
 - `embedding.h5ad`: AnnData file containing learned cell embeddings
 - `figures/`: visualization results
+
+
+## License
+
+This project is licensed under the MIT License. See the [`LICENSE`](./LICENSE) file for details.
 
 ## Citation
 
